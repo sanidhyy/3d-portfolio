@@ -182,7 +182,7 @@ Useful resources and dependencies that are used in 3D Portfolio.
 
 <!--- DEPENDENCIES_START --->
 - [@netlify/functions](https://www.npmjs.com/package/@netlify/functions): ^6.1.1
-- [@netlify/vite-plugin](https://www.npmjs.com/package/@netlify/vite-plugin): ^3.0.1
+- [@netlify/vite-plugin](https://www.npmjs.com/package/@netlify/vite-plugin): ^3.2.0
 - [@react-three/drei](https://www.npmjs.com/package/@react-three/drei): ^10.7.9
 - [@react-three/fiber](https://www.npmjs.com/package/@react-three/fiber): ^9.8.2
 - [@tailwindcss/vite](https://www.npmjs.com/package/@tailwindcss/vite): ^4.3.5
